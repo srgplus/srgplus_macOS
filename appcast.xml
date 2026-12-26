@@ -3,6 +3,14 @@
     <channel>
         <title>SRG Plus</title>
         <item>
+            <title>2.56</title>
+            <pubDate>Sat, 26 Dec 2026 14:45:16 -0800</pubDate>
+            <sparkle:version>2.56</sparkle:version>
+            <sparkle:shortVersionString>2.56</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/srgplus/srgplus_macOS/releases/latest/download/SRG+.dmg" length="161597797" type="application/octet-stream" sparkle:edSignature="w20FTd5tMz6vre/vyhNafcORerZqgHSkyPs40zyoGPrlb2E4ixA2u4yV8tFN5W+8qRsYXyPrjj6TQldoONZ7Cw=="/>
+        </item>
+        <item>
             <title>2.55.2</title>
             <pubDate>Fri, 25 Dec 2026 16:29:25 -0800</pubDate>
             <sparkle:version>2.55.2</sparkle:version>
